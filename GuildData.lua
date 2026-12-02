@@ -9,8 +9,8 @@ ns.GuildData = {
     -- age the data without knowing what zone this machine was in.
     -- generated_at is the same instant rendered as UTC, kept for humans
     -- reading the file and as the fallback for schema 2 readers.
-    generated_epoch = 1796116413,
-    generated_at = "2026-12-01 09:13:33",
+    generated_epoch = 1796202747,
+    generated_at = "2026-12-02 09:12:27",
     region = "us",
     realm = "khadgar",
     guild = "riddle-of-steel",
@@ -47,7 +47,7 @@ ns.GuildData = {
     ["Danorman-perenolde"] = 295,
     ["Darkestdeath-doomhammer"] = 288,
     ["Darnilan-malygos"] = 304,
-    ["Demzy-feathermoon"] = 334,
+    ["Demzy-feathermoon"] = 333,
     ["Denzy-feathermoon"] = 312,
     ["Dethfoxwrthy-khadgar"] = 146,
     ["Di-mannoroth"] = 323,
@@ -71,7 +71,7 @@ ns.GuildData = {
     ["Faeowynne-area-52"] = 282,
     ["Fayzon-khadgar"] = 287,
     ["Fayzon-stormrage"] = 163,
-    ["Fionorgen-doomhammer"] = 331,
+    ["Fionorgen-doomhammer"] = 332,
     ["Flaildh-antonidas"] = 331,
     ["Flailuid-antonidas"] = 324,
     ["Friarplat-antonidas"] = 637,
@@ -218,7 +218,7 @@ ns.GuildData = {
     ["Thimble-uldum"] = 38,
     ["Throttle-khadgar"] = 83,
     ["Tiggle-antonidas"] = 288,
-    ["Tìmb-whisperwind"] = 333,
+    ["Tìmb-whisperwind"] = 334,
     ["Toltonzz-illidan"] = 281,
     ["Totemator-exodar"] = 322,
     ["Twistedlover-zuljin"] = 243,
