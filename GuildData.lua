@@ -9,8 +9,8 @@ ns.GuildData = {
     -- age the data without knowing what zone this machine was in.
     -- generated_at is the same instant rendered as UTC, kept for humans
     -- reading the file and as the fallback for schema 2 readers.
-    generated_epoch = 1796289140,
-    generated_at = "2026-12-03 09:12:20",
+    generated_epoch = 1796375382,
+    generated_at = "2026-12-04 09:09:42",
     region = "us",
     realm = "khadgar",
     guild = "riddle-of-steel",
@@ -62,9 +62,9 @@ ns.GuildData = {
     ["Drosmac-doomhammer"] = 278,
     ["Drøgøth-kiljaeden"] = 330,
     ["Easybake-sargeras"] = 149,
-    ["Ellise-uldum"] = 299,
+    ["Ellise-uldum"] = 305,
     ["Elmö-mannoroth"] = 291,
-    ["Elronnd-doomhammer"] = 332,
+    ["Elronnd-doomhammer"] = 331,
     ["Eluveitie-lightbringer"] = 320,
     ["Epia-antonidas"] = 335,
     ["Erni-mannoroth"] = 326,
@@ -194,7 +194,7 @@ ns.GuildData = {
     ["Sitruc-queldorei"] = 332,
     ["Sitruc-wildhammer"] = 325,
     ["Skullborn-uldum"] = 123,
-    ["Sockra-medivh"] = 292,
+    ["Sockra-medivh"] = 293,
     ["Soiasi-dalaran"] = 257,
     ["Soliera-illidan"] = 272,
     ["Sollast-kelthuzad"] = 325,
