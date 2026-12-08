@@ -9,8 +9,8 @@ ns.GuildData = {
     -- age the data without knowing what zone this machine was in.
     -- generated_at is the same instant rendered as UTC, kept for humans
     -- reading the file and as the fallback for schema 2 readers.
-    generated_epoch = 1796634702,
-    generated_at = "2026-12-07 09:11:42",
+    generated_epoch = 1796720998,
+    generated_at = "2026-12-08 09:09:58",
     region = "us",
     realm = "khadgar",
     guild = "riddle-of-steel",
@@ -41,7 +41,7 @@ ns.GuildData = {
     ["Claír-tichondrius"] = 295,
     ["Crackilz-area-52"] = 289,
     ["Crazzik-bleeding-hollow"] = 322,
-    ["Crispìn-antonidas"] = 334,
+    ["Crispìn-antonidas"] = 335,
     ["Crosben-exodar"] = 335,
     ["Dagron-sargeras"] = 294,
     ["Danorman-perenolde"] = 295,
@@ -187,7 +187,7 @@ ns.GuildData = {
     ["Sabelinå-perenolde"] = 324,
     ["Sanctity-antonidas"] = 319,
     ["Sarson-antonidas"] = 318,
-    ["Savalla-moknathal"] = 292,
+    ["Savalla-moknathal"] = 293,
     ["Séleste-whisperwind"] = 320,
     ["Shambúlance-blackrock"] = 284,
     ["Silanthius-akama"] = 281,
