@@ -9,8 +9,8 @@ ns.GuildData = {
     -- age the data without knowing what zone this machine was in.
     -- generated_at is the same instant rendered as UTC, kept for humans
     -- reading the file and as the fallback for schema 2 readers.
-    generated_epoch = 1796893870,
-    generated_at = "2026-12-10 09:11:10",
+    generated_epoch = 1796980241,
+    generated_at = "2026-12-11 09:10:41",
     region = "us",
     realm = "khadgar",
     guild = "riddle-of-steel",
@@ -47,7 +47,7 @@ ns.GuildData = {
     ["Danorman-perenolde"] = 295,
     ["Darkestdeath-doomhammer"] = 288,
     ["Darnilan-malygos"] = 304,
-    ["Demzy-feathermoon"] = 334,
+    ["Demzy-feathermoon"] = 333,
     ["Denzy-feathermoon"] = 312,
     ["Dethfoxwrthy-khadgar"] = 222,
     ["Di-mannoroth"] = 323,
@@ -66,7 +66,7 @@ ns.GuildData = {
     ["Elmö-mannoroth"] = 291,
     ["Elronnd-doomhammer"] = 333,
     ["Eluveitie-lightbringer"] = 320,
-    ["Epia-antonidas"] = 335,
+    ["Epia-antonidas"] = 332,
     ["Erni-mannoroth"] = 326,
     ["Faeowynne-area-52"] = 282,
     ["Fayzon-khadgar"] = 287,
@@ -231,7 +231,7 @@ ns.GuildData = {
     ["Vindaku-tichondrius"] = 307,
     ["Warlockliz-area-52"] = 125,
     ["Wereßeàr-stormrage"] = 304,
-    ["Windowlycker-medivh"] = 332,
+    ["Windowlycker-medivh"] = 333,
     ["Wrinlee-doomhammer"] = 73,
     ["Xeevala-antonidas"] = 272,
     ["Yerkk-bleeding-hollow"] = 287,
