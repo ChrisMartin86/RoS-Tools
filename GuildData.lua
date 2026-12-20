@@ -9,8 +9,8 @@ ns.GuildData = {
     -- age the data without knowing what zone this machine was in.
     -- generated_at is the same instant rendered as UTC, kept for humans
     -- reading the file and as the fallback for schema 2 readers.
-    generated_epoch = 1797671230,
-    generated_at = "2026-12-19 09:07:10",
+    generated_epoch = 1797757643,
+    generated_at = "2026-12-20 09:07:23",
     region = "us",
     realm = "khadgar",
     guild = "riddle-of-steel",
@@ -185,7 +185,7 @@ ns.GuildData = {
     ["Ryppt-antonidas"] = 304,
     ["Sabelinå-perenolde"] = 324,
     ["Sanctity-antonidas"] = 319,
-    ["Sarson-antonidas"] = 318,
+    ["Sarson-antonidas"] = 319,
     ["Savalla-moknathal"] = 302,
     ["Séleste-whisperwind"] = 320,
     ["Shambúlance-blackrock"] = 284,
@@ -216,7 +216,7 @@ ns.GuildData = {
     ["Thillak-doomhammer"] = 117,
     ["Thimble-uldum"] = 38,
     ["Throttle-khadgar"] = 83,
-    ["Tiggle-antonidas"] = 293,
+    ["Tiggle-antonidas"] = 296,
     ["Tìmb-whisperwind"] = 335,
     ["Toltonzz-illidan"] = 281,
     ["Totemator-exodar"] = 322,
@@ -226,7 +226,7 @@ ns.GuildData = {
     ["Vacuatrix-proudmoore"] = 297,
     ["Vaustul-zuljin"] = 328,
     ["Vàlderon-stormrage"] = 335,
-    ["Verdereina-thunderlord"] = 335,
+    ["Verdereina-thunderlord"] = 336,
     ["Vindaku-tichondrius"] = 307,
     ["Warlockliz-area-52"] = 125,
     ["Wereßeàr-stormrage"] = 304,
