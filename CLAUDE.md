@@ -52,7 +52,7 @@ Core/Data.lua    ns.Data — Build() + read-only query API
 Core/Comm.lua    live per-player ilvl over the GUILD addon channel
 Core/Sync.lua    whole-roster snapshot sync between guildmates
 Core/Events.lua  the one event frame; drives the lifecycle
-Modules/*.lua    Tooltip, Roster, Browser, Commands
+Modules/*.lua    Tooltip, Chat, Roster, Browser, Awards, Commands
 ```
 
 **Module lifecycle.** Modules are plain tables registered with
@@ -99,6 +99,20 @@ logs the failing key.
 - Any new WoW global must be added to `read_globals` in `.luacheckrc` or lint
   fails.
 
+## Healer Appreciation Awards
+
+`Modules/Awards.lua` is the one module that is not about item level, and the only
+thing in the addon that speaks in public chat. Three rules:
+
+- **`awardsAuto` defaults to off and stays that way.** CurseForge ships this to
+  the whole guild; an update must never make someone's client start posting in a
+  pug's party chat.
+- **Skip, never guess.** Meter values can be secret in combat. An unreadable
+  metric drops its award; it is never read as zero. Likewise an unreadable
+  *roster* is not a changed roster: `sameGroup` returns nil for that, not false.
+- **It owns its own event frame** rather than adding nine Mythic+ events to
+  `Core/Events.lua`, which drives the lifecycle and nothing module-specific.
+
 ## Conventions
 
 - 2-space indent for Lua, 4 for Python (`.editorconfig`); LF endings, final
@@ -119,6 +133,7 @@ luacheck .
 lua5.1 Tools/sync-harness.lua
 lua5.1 Tools/module-checks.lua
 lua5.1 Tools/events-missing-check.lua
+lua5.1 Tools/awards-checks.lua
 dotnet test .\Sidecar\RoSTools.Sidecar.sln
 python .\Tools\ops-checks.py
 pwsh -File .\Tools\release-selection.Tests.ps1
@@ -130,7 +145,8 @@ must pass before any change to `Core/Sync.lua` is considered done.
 `Tools/module-checks.lua` does the same for `Modules/*.lua`, stubbing the widget
 API (`CreateFrame`, `hooksecurefunc`, `CommunitiesMemberListEntryMixin`, font
 strings) so roster annotation, `/ros set` parsing and the browser list can be
-exercised offline. `Tools/ops-checks.py` covers the Python exporter and the
+exercised offline. `Tools/awards-checks.lua` drives whole simulated Mythic+ keys
+through `Modules/Awards.lua` on a fake clock. `Tools/ops-checks.py` covers the Python exporter and the
 comparer; `Tools/release-selection.Tests.ps1` lifts the pure helpers out of
 `scripts/Install-Sidecar.ps1` by AST and tests the release-selection and version
 arithmetic against the shipped code. All of them exit non-zero on failure.

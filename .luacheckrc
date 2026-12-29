@@ -37,6 +37,11 @@ read_globals = {
   -- Addon comm (Core/Comm.lua, Core/Sync.lua)
   "C_ChatInfo", "C_Timer", "IsInGuild", "GetTime",
   "C_GuildInfo", "GetNumGuildMembers", "GetGuildRosterInfo",
+  -- Mythic+ awards (Modules/Awards.lua)
+  "C_ChallengeMode", "C_DamageMeter", "C_SpecializationInfo",
+  "GetSpecialization", "GetSpecializationRole", "InCombatLockdown",
+  "IsInGroup", "IsInRaid", "LE_PARTY_CATEGORY_INSTANCE", "SendChatMessage",
+  "UnitFullName", "UnitGroupRolesAssigned", "UnitGUID",
   -- Widget templates / helpers
   "FauxScrollFrame_GetOffset", "FauxScrollFrame_Update",
   "FauxScrollFrame_OnVerticalScroll", "FauxScrollFrame_SetOffset",

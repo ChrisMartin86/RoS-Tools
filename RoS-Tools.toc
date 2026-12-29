@@ -1,8 +1,8 @@
 ## Interface: 120105
 ## Title: RoS-Tools
-## Notes: Shows guild item levels from an external Blizzard API export.
+## Notes: Guild item levels everywhere you see a name, plus Healer Appreciation Awards for Mythic+.
 ## Author: Icebyte-Moon Guard
-## Version: 2.4.1
+## Version: 2.5.0
 ## SavedVariables: RoSToolsDB
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
 ## X-Category: Guild
@@ -23,6 +23,7 @@ Modules\Tooltip.lua
 Modules\Chat.lua
 Modules\Roster.lua
 Modules\Browser.lua
+Modules\Awards.lua
 Modules\Commands.lua
 
 # Event loop last, so every module has registered by the time it fires

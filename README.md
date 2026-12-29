@@ -7,6 +7,9 @@ Community API export rather than from inspection.
 Item level appears in unit tooltips, in the Guild & Communities roster, and in
 a standalone browser window.
 
+It also hands out [Healer Appreciation Awards](#healer-appreciation-awards) after
+Mythic+ keys you heal.
+
 ---
 
 ## Layout
@@ -29,6 +32,7 @@ RoS-Tools/
 │   ├── Chat.lua                Realm suffix strip on chat player names
 │   ├── Roster.lua              Guild & Communities roster annotation
 │   ├── Browser.lua             Standalone roster window
+│   ├── Awards.lua              Healer Appreciation Awards for Mythic+
 │   └── Commands.lua            /ros slash commands
 ├── Tools/
 │   └── fetch_guild_info.py     Regenerates Data/GuildData.lua
@@ -113,6 +117,7 @@ Tray menu, the data console, what it writes to disk, and how to remove it:
 | `/ros top [n]` | Highest item levels, default 10 |
 | `/ros stats` | Median, mean, range, export age |
 | `/ros sync` | Where the roster came from and how old it is |
+| `/ros awards` | Healer Appreciation Awards: status and subcommands |
 | `/ros set` | List all options and current values |
 | `/ros set <option> [on\|off]` | Toggle or set an option |
 | `/ros reload` | Rebuild the lookup table in place |
@@ -140,7 +145,43 @@ lookup.
 | `syncEnabled` | on | Sync the whole roster with guildmates who have a newer export |
 | `syncShare` | on | Serve your roster when a guildmate asks (off = receive only) |
 | `syncNotify` | on | Print a line when a newer roster is adopted |
+| `awardsEnabled` | on | Track Mythic+ keys you heal and work out awards |
+| `awardsAuto` | off | Post those awards to party chat without being asked |
 | `debug` | off | Verbose logging |
+
+---
+
+## Healer Appreciation Awards
+
+Heal a Mythic+ key with four teammates and, when it ends (timed or not), the
+addon works out who made it easier. The healer running it cannot win.
+
+| Award | Goes to |
+| --- | --- |
+| Healer's Favorite | Least avoidable damage taken |
+| Heavy Hitter | Most total damage dealt |
+| Silence Is Golden | Most successful interrupts |
+| The Healer's Assistant | Most successful dispels by a tank or damage dealer |
+| Survivors Club | Everyone with zero deaths |
+
+Ties share. A total of zero never wins a "most" award.
+
+| Command | Effect |
+| --- | --- |
+| `/ros awards` | Status and this list |
+| `/ros awards preview` | Show the last key's awards, only to you |
+| `/ros awards announce` | Post them to party, or resume where it stopped |
+| `/ros awards next` | Post just the next line |
+| `/ros awards cancel` | Stop an announcement |
+| `/ros awards auto on\|off` | Announce by itself after each key |
+| `/ros awards on\|off` | Turn awards on or off |
+| `/ros awards test` | Show sample awards, only to you |
+| `/ros awards testparty` | Post two labeled test lines to party |
+
+Numbers come from Blizzard's own damage meter, read at key start and again after
+completion. An award whose data is missing, protected or inconsistent is skipped
+rather than guessed. Results last for the session: a reload, a roster change
+mid-key or a manual meter reset mid-key loses some or all of them.
 
 ---
 

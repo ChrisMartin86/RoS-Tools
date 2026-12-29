@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.5.0
+
+### Added
+
+- **Healer Appreciation Awards.** Heal a Mythic+ key and RoS-Tools works out
+  who made it easier: least avoidable damage, most damage, most interrupts,
+  most dispels from a non-healer, and everyone who never died. Praise only, no
+  rankings and no blame. When the key ends, `/ros awards preview` shows you the
+  list and `/ros awards announce` posts it to party.
+- Nothing is posted unless you ask. `/ros awards auto on` makes it post by
+  itself after every key you heal; `/ros awards test` shows a sample.
+- Originally Julia's standalone addon. If you have that one installed, disable
+  it -- until you do, the built-in version stands down so your party is not
+  thanked twice. `/haa` is now `/ros awards`, and settings start fresh.
+
 ## 2.4.1
 
 - **Updated for patch 12.1.5.** CurseForge and the in-game AddOns list no

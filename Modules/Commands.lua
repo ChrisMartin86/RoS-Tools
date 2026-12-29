@@ -234,6 +234,15 @@ register("sync", "[now|forget]", "Roster snapshot sync status and controls", fun
   end
 end)
 
+register("awards", "[command]", "Healer Appreciation Awards for Mythic+", function(args)
+  local awards = ns:GetModule("Awards")
+  if not awards then
+    ns.Error("awards are unavailable")
+    return
+  end
+  awards:Command(args)
+end)
+
 register("reload", "", "Rebuild the lookup table from Data/GuildData.lua", function()
   -- Build() returns the local total, which is what this line is about: the
   -- lookup table that was just rebuilt, not the subset Sync would serialize.

@@ -30,6 +30,8 @@ local DEFAULTS = {
   syncEnabled    = true,   -- roster snapshot sync with guildmates (gates both directions)
   syncShare      = true,   -- serve your snapshot when asked (off = receive only)
   syncNotify     = true,   -- print a line when a newer roster is adopted
+  awardsEnabled  = true,   -- track Mythic+ keys you heal and work out awards
+  awardsAuto     = false,  -- post those awards to party chat without being asked
   debug          = false,
 }
 
